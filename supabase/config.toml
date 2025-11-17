@@ -1,0 +1,14 @@
+
+project_id = "ygkhedfobtuilwddkaxt"
+
+[functions.fetch-user-data]
+verify_jwt = false
+
+[functions.create-user]
+verify_jwt = false
+
+[functions.sync-shopify-orders]
+verify_jwt = false
+
+[functions.sync-shopify-orders-v2]
+verify_jwt = false
